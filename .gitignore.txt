@@ -1,0 +1,28 @@
+# 排除 Spyder 專案檔案
+.spyproject/
+
+# 排除 Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 排除虛擬環境
+venv/
+env/
+.venv/
+ENV/
+
+# 排除資料夾中的 100MB 以上大檔案
+# GitHub 限制 100MB
+# （無法自動判斷，只是提示：不要加入大型 CSV、影片等）
+*.mp4
+*.mov
+*.avi
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.csv
+
+# 若你要保留小型 CSV，請把上面的 *.csv 刪掉
